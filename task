@@ -1,5 +1,13 @@
+$ git init
+
+
 - Git must have your email and name
 
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 
+
+. means everything
+
+
+git commit -m "Added task"
