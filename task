@@ -6,8 +6,11 @@ $ git init
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 
+git add .
 
 . means everything
 
 
 git commit -m "Added task"
+
+git diff : shows what we changed
