@@ -14,3 +14,7 @@ git add .
 git commit -m "Added task"
 
 git diff : shows what we changed
+
+
+## Faster commit:
+git commit -am 
