@@ -11,3 +11,6 @@ git diff : shows what we changed
 
 ## Faster commit:
 git commit -am 
+
+
+A new line to understand git add
